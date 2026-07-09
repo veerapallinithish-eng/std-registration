@@ -87,7 +87,6 @@
     document.querySelectorAll('.error').forEach(s=>s.textContent='');
     successMessage.hidden = true;
   });
-
   // Theme toggle
   function applyTheme(checked){
     if(checked) document.body.setAttribute('data-theme','dark'); else document.body.removeAttribute('data-theme');
