@@ -1,0 +1,3 @@
+
+
+I created a **Student Registration Form** using **HTML, CSS, and JavaScript**. The form has fields for Full Name, Email, Phone Number, Course, Password, and Confirm Password. JavaScript checks that all fields are filled, validates the email and phone number, and makes sure both passwords match. When all details are correct, a success message is shown, the data is saved in Local Storage, and the form is reset. The form is also responsive, so it works well on both mobile and desktop devices.
